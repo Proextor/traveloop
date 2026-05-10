@@ -1,0 +1,61 @@
+
+@layer base {
+  :root {
+    /* Color Palette */
+    --bg-primary: #040816;
+    --bg-secondary: #071224;
+    --bg-tertiary: #0A162C;
+
+    --surface-glass: rgba(10, 20, 40, 0.45);
+    --surface-card: rgba(12, 18, 35, 0.72);
+
+    --border-primary: rgba(255, 255, 255, 0.08);
+    --border-glow: rgba(0, 195, 255, 0.25);
+
+    --text-primary: #F5F7FF;
+    --text-secondary: #9FB0D0;
+    --text-muted: #667899;
+
+    --accent-blue: #00C2FF;
+    --accent-purple: #7A5CFF;
+    --accent-cyan: #33FFD2;
+
+    /* Spacing & Radii */
+    --radius-premium: 1.5rem;
+    --radius-card: 1rem;
+    --radius-button: 0.75rem;
+
+    --spacing-card-pad: 24px;
+    --spacing-section: 48px;
+  }
+}
+
+@layer utilities {
+  .glass-premium {
+    @apply bg-[var(--surface-glass)] backdrop-blur-xl border border-[var(--border-primary)] shadow-2xl;
+  }
+
+  .glass-card {
+    @apply bg-[var(--surface-card)] backdrop-blur-lg border border-[var(--border-primary)] rounded-[var(--radius-card)] p-[var(--spacing-card-pad)];
+  }
+
+  .glow-border {
+    @apply border-[var(--border-glow)] shadow-[0_0_20px_var(--border-glow)];
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px var(--accent-blue);
+  }
+  
+  .text-glow-cyan {
+    text-shadow: 0 0 20px var(--accent-cyan);
+  }
+
+  .text-glow-purple {
+    text-shadow: 0 0 20px var(--accent-purple);
+  }
+
+  .ambient-bg {
+    @apply bg-gradient-to-br from-[var(--bg-primary)] via-[var(--bg-secondary)] to-[var(--bg-tertiary)];
+  }
+}
